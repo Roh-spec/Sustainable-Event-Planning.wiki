@@ -1,10 +1,9 @@
 # Team and Credits
 
-| Name | GitHub |
-| Rohit M Hudge | [@Roh-spec](https://github.com/Roh-spec) |
-| Pudugosula Sai Punith | [@Sai-Punith-27](https://github.com/Sai-Punith-27) |
-| Aakarsh Roshan Sharma | [@Aakarsh-88](https://github.com/Aakarsh-88) |
-| Aditya Kumar Singh | [@AdityaSingh-1703](https://github.com/AdityaSingh-1703) |
+| Name | GitHub | Role |
+| --- | --- | --- |
+| [Your Full Name] | [@Roh-spec](https://github.com/Roh-spec) | [your role] |
+| [Sai Punith's Full Name] | [@Sai-Punith-27](https://github.com/Sai-Punith-27) | [his role] |
 
 The main repository is [Sai-Punith-27/Sustainable-Event-Planning](https://github.com/Sai-Punith-27/Sustainable-Event-Planning); this repository is a working fork of it.
 
