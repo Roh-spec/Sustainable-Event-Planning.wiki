@@ -5,7 +5,7 @@
 **Use it**
 - [[Getting Started]]
 - [[Deployment Guide]]
-- [[FAQ and Troubleshooting]]
+- [[Troubleshooting]]
 
 **Understand it**
 - [[Architecture]]
