@@ -56,5 +56,3 @@ Copy `.env.example` to `.env`.
 2. Fill in the seven steps in order. The Food and Waste steps show a live receipt as you type.
 3. On the plans step, compare the three alternatives, pick one, and open the complete plan.
 4. Use your browser's print function on the complete plan for a printable day sheet.
-
-Problems? See [[FAQ and Troubleshooting]].
