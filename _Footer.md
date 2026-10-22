@@ -1,0 +1,1 @@
+EcoPlan · Licensed as described in the repository's LICENSE file · [Source code](https://github.com/Roh-spec/Sustainable-Event-Planning)
