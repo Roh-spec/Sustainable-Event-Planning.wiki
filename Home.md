@@ -32,7 +32,7 @@ EcoPlan walks an organiser through seven steps, from event details to a printabl
 | Run tests and checks | [[Testing and CI]] |
 | Contribute | [[Contributing]] |
 | See what's built and planned | [[Roadmap]] and [[Known Issues]] |
-| Fix a problem | [[FAQ and Troubleshooting]] |
+| Fix a problem | [[Troubleshooting]] |
 
 ## Status at a glance
 Implemented: events, budget, constraints, assumption engine, food planning, waste planning, cost engine, constraint engine, plan alternatives, complete plan, 7-step wizard.
