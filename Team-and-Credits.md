@@ -1,9 +1,9 @@
 # Team and Credits
 
-| Name | GitHub | Role |
-| --- | --- | --- |
-| [Your Full Name] | [@Roh-spec](https://github.com/Roh-spec) | [your role] |
-| [Sai Punith's Full Name] | [@Sai-Punith-27](https://github.com/Sai-Punith-27) | [his role] |
+| Name | GitHub |
+| --- | --- |
+| [Your Full Name] | [@Roh-spec](https://github.com/Roh-spec) |
+| [Sai Punith's Full Name] | [@Sai-Punith-27](https://github.com/Sai-Punith-27) |
 
 The main repository is [Sai-Punith-27/Sustainable-Event-Planning](https://github.com/Sai-Punith-27/Sustainable-Event-Planning); this repository is a working fork of it.
 
